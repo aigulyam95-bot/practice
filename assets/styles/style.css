@@ -1,0 +1,99 @@
+body {
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #fff;
+    width: 380px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+
+.image {
+    position: relative;
+    width: 100%;
+    height: 264px;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.discount {
+    position: absolute;
+    top: 34px;
+    left: 37px;
+    background: #e74c3c;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.heart {
+    position: absolute;
+    top: 36px;
+    right: 32px;
+    color: #c0c0c0;
+}
+
+.card__title {
+    padding: 15px 20px;
+    flex-grow: 1;
+}
+
+.card__title h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+    font-size: 16px;
+    color: #000000;
+}
+
+.price {
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.buy {
+    background: #71c2de;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 0 10px 10px;
+}
+
+.buy__dark {
+    background: #2c2c2c;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 0 10px 10px;
+}
+
+.buy:hover {
+    opacity: 0.9;
+}
